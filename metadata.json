@@ -1,0 +1,6 @@
+{
+  "name": "Tap Shop & Eat",
+  "description": "Premium South Indian e-commerce food ordering platform serving crispy dosas, steaming hot fluffy idlis, and traditional state meals delivered fresh in insulated banana leaf pockets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

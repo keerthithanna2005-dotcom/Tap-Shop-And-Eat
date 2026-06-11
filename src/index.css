@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Poppins", system-ui, -apple-system, sans-serif;
+  
+  --color-primary: #FF7A00;
+  --color-primary-hover: #E06B00;
+  --color-secondary: #228B22;
+  --color-accent: #D4A017;
+  --color-brand-bg: #FFFFFF;
+  --color-brand-dark: #1F2937;
+  --color-brand-muted: #6B7280;
+  
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-float: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff7a00;
+}
+
+/* Veg / Non-Veg Indicator icons */
+.veg-box {
+  border: 1.5px solid #228B22;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+}
+.veg-circle {
+  width: 8px;
+  height: 8px;
+  background-color: #228B22;
+  border-radius: 9999px;
+}
+
+.nonveg-box {
+  border: 1.5px solid #DC2626;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+}
+.nonveg-triangle {
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 9px solid #DC2626;
+  border-radius: 1px;
+}
+
+/* Base custom font tags */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+body {
+  font-family: var(--font-sans);
+}
